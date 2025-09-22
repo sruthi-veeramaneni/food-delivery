@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Menu - Food Delivery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fafafa;
+    }
+    header {
+      background: #ff5722;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .item {
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .item img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    button {
+      margin-top: 10px;
+      background: #4caf50;
+      color: #fff;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #388e3c;
+    }
+    nav {
+      text-align: center;
+      margin: 15px;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #ff5722;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍔 Food Delivery - Menu</h1>
+  </header>
+
+  <nav>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart</a>
+    <a href="login.html">Logout</a>
+  </nav>
+
+  <div class="menu">
+    <div class="item">
+      <img src="https://via.placeholder.com/200x150?text=Pizza" alt="Pizza">
+      <h3>Pizza</h3>
+      <p>₹299</p>
+      <button onclick="location.href='cart.html'">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="https://via.placeholder.com/200x150?text=Burger" alt="Burger">
+      <h3>Burger</h3>
+      <p>₹149</p>
+      <button onclick="location.href='cart.html'">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="https://via.placeholder.com/200x150?text=Pasta" alt="Pasta">
+      <h3>Pasta</h3>
+      <p>₹199</p>
+      <button onclick="location.href='cart.html'">Add to Cart</button>
+    </div>
+  </div>
+</body>
+</html>
